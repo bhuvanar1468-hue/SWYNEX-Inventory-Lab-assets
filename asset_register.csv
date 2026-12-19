@@ -1,0 +1,4 @@
+asset_id,asset_name,owner,total_events,services_seen,severities_seen,source_file
+LAB-01,LAB-01,Not supplied in practice-data.csv,8,"Consultation, Installation","high, low, medium",practice-data.csv
+LAB-02,LAB-02,Not supplied in practice-data.csv,10,"Consultation, Installation, Repair","high, low",practice-data.csv
+LAB-03,LAB-03,Not supplied in practice-data.csv,6,"Installation, Repair","high, low, medium",practice-data.csv
