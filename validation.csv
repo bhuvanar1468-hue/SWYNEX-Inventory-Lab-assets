@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 rows, 3 unique assets irukanum","24 rows, 3 assets than iruku. LAB-01=8, LAB-02=10, LAB-03=6",Pass,practice-data.csv row count + asset_register.csv
+T02,Missing or empty input,"Entha column layum empty iruka koodathu","Ella 6 column layum 0 empty values",Pass,Missing value check - 0 in all columns
+T03,Constraint violation,"severity low/medium/high mattum, duplicate iruka koodathu","vera value illa, duplicate event_id 0",Pass,Value check + duplicate check
